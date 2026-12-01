@@ -39,20 +39,25 @@
 }
 
 .week-nav {
-    flex-direction: column;
-    align-items: flex-start;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
     margin: 26px 0 18px;
 }
 
 .nav-group {
     flex-direction: row;
     align-items: center;
+    width: 100%;
     margin-bottom: 8px;
 }
 
 .week-nav-label {
     flex-grow: 0;
     flex-shrink: 0;
+    margin-right: 12px;
+    margin-top: 4px;
     min-width: auto;
     -unity-text-align: middle-left;
     font-size: 17px;

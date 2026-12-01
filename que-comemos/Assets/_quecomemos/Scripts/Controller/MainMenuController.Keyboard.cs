@@ -158,27 +158,6 @@ namespace QueComemos.UI
             //field.selectAllOnMouseUp = false;
             //field.keyboardType = TouchScreenKeyboardType.NamePhonePad;
 
-            // Solo la PRIMERA letra del texto en mayúscula
-            if (capitalizeFirstLetter)
-            {
-                field.RegisterValueChangedCallback(evt =>
-                {
-                    string value = evt.newValue;
-
-                    if (string.IsNullOrEmpty(value) || !char.IsLower(value[0]))
-                        return;
-
-                    int cursor = field.cursorIndex;
-
-                    field.SetValueWithoutNotify(
-                        char.ToUpper(value[0]) + value.Substring(1)
-                    );
-
-                    field.cursorIndex = cursor;
-                    field.selectIndex = cursor;
-                });
-            }
-
             // KEYBOARD SCROLLING
             field.RegisterCallback<FocusInEvent>(evt =>
             {
